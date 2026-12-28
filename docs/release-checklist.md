@@ -1,5 +1,7 @@
 # BatchRecover 0.1.0 release preparation
 
+> **Historical prepublication record.** BatchRecover 0.1.0 is now available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). The preparation instructions, decisions, open gates and evidence below are retained as recorded before publication; they do not describe the current publication status or establish which final commit or bundle was published. Do not treat this record as authorization for a new release.
+
 This sprint prepares a local candidate only. **No publication, upload, tag or GitHub release is authorized.** The owner has authorized preparing version 0.1.0 and its SCM tag metadata, but not creating the tag or publishing.
 
 ## Local validation

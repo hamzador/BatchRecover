@@ -1,5 +1,7 @@
 # Windows: build and sign the final 0.1.0 bundle
 
+> **Historical prepublication record.** BatchRecover 0.1.0 is now available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). The preparation instructions, decisions, open gates and evidence below are retained as recorded before publication; they do not describe the current publication status or establish which final commit or bundle was published. Do not treat this record as authorization for a new release.
+
 Local preparation only. Do not upload the archive, invoke Maven deploy, or create a Git tag. The POM's SCM tag v0.1.0 is metadata for a planned future tag, not proof that it exists.
 
 Prerequisites: Java 21, Git, Python 3, GnuPG with the owner-controlled signing key. Docker is required for the full local integration suite; if Docker is unavailable, rely on the complete green CI for the **exact** commit and treat the local build as packaging only, not a new test run.

@@ -1,6 +1,6 @@
 # Contributing
 
-BatchRecover 0.1.0 is prepared but not yet published; contributions are subject to the repository's Apache-2.0 license. Please open an issue to discuss proposed changes before submitting a patch.
+BatchRecover 0.1.0 is available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0); contributions are subject to the repository's Apache-2.0 license. Please open an issue to discuss proposed changes before submitting a patch.
 
 ## Build
 

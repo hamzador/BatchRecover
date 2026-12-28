@@ -1,6 +1,6 @@
 # Spring Boot starter (0.1.0)
 
-Tested target: Java 21, Spring Boot 4.0.9, Spring Batch 6.0.6; bounded memory and PostgreSQL 16, MySQL 8.4, Oracle Free 23, native H2 2.4 are tested. Other versions and distributed processing are not certified. Install version 0.1.0 locally with `./mvnw -B clean install` (Docker required for integration tests); there is no published BatchRecover artifact yet.
+Tested target: Java 21, Spring Boot 4.0.9, Spring Batch 6.0.6; bounded memory and PostgreSQL 16, MySQL 8.4, Oracle Free 23, native H2 2.4 are tested. Other versions and distributed processing are not certified. Version 0.1.0 is available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0); add the dependency below without building the library locally.
 
 ```xml
 <dependency>
@@ -82,6 +82,6 @@ Timer count measures poll/reap calls; total time includes repository work. Calli
 
 ## Operational boundaries
 
-Secure stored payloads and audit metadata, manage access to the local API and database, and synchronize host and database clocks. BatchRecover does not supply authentication, arbitrary data masking, automatic payload encryption, or remote exactly-once semantics. No production certification. Review the [release checklist](release-checklist.md) before publishing.
+Secure stored payloads and audit metadata, manage access to the local API and database, and synchronize host and database clocks. BatchRecover does not supply authentication, arbitrary data masking, automatic payload encryption, or remote exactly-once semantics. No production certification. See the [historical release checklist](release-checklist.md) for the scope of prepublication validation.
 
 For JDBC dialect detection, explicit configuration, custom extensions and offline generation of migrations, see [SQL dialects](sql-dialects.md). A driver must be supplied by the host.

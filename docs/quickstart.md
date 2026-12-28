@@ -4,7 +4,7 @@ BatchRecover captures terminal processor skips explicitly enrolled in a sequenti
 
 ## 1. Choose storage
 
-The 0.1.0 artifacts are not yet published. Install locally from the release checkout first: `./mvnw -B -ntp -Prelease-preparation clean install` (Java 21; Docker for integration tests). For a one-shot run without Docker, `./mvnw -B -ntp -DskipTests install` installs unverified local artifacts; run the full suite before release.
+Version 0.1.0 is available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). Use Java 21 with the tested Spring Boot 4.0.9 / Spring Batch 6.0.6 stack. No local library build or additional Maven repository is required.
 
 Add the starter:
 
@@ -48,7 +48,7 @@ This fragment uses application-provided selected and approvedPayload values. The
 
 ## 4. Try the working examples
 
-[Memory and PostgreSQL consumer applications](../consumer-examples/README.md) run a real job and targeted replay from locally installed JARs. They require no source dependency on the library reactor.
+[Memory and PostgreSQL consumer applications](../consumer-examples/README.md) run a real job and targeted replay using the published 0.1.0 artifacts. They require no source dependency on the library reactor.
 
 ## Troubleshooting
 

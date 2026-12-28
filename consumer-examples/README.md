@@ -1,11 +1,8 @@
 # Standalone Spring Boot consumers
 
-These two applications are **outside the library Maven reactor**, have their own Spring Boot 4.0.9 parent, and resolve BatchRecover through installed artifacts. They use real Boot auto-configuration discovery, explicit listener registration, a real Spring Batch job and a typed recovery handler. Neither is a release artifact. The demo applications retain their own 1.0.0-SNAPSHOT versions.
+These two applications are **outside the library Maven reactor**, have their own Spring Boot 4.0.9 parent, and resolve BatchRecover 0.1.0 from Maven Central. They use real Boot auto-configuration discovery, explicit listener registration, a real Spring Batch job and a typed recovery handler. Neither is a release artifact. The demo applications retain their own 1.0.0-SNAPSHOT versions.
 
-From the 0.1.0 repository checkout, install the unpublished library first (Java 21, Maven wrapper, Docker for JDBC integration):
-```sh
-./mvnw -B -ntp -Prelease-preparation clean install
-```
+Run the commands below from the repository root with Java 21 and the Maven wrapper (Docker is required for JDBC integration). Version 0.1.0 is available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0); no local library build is required. To test unpublished source changes instead, first install the modified library locally with `./mvnw -B -ntp -Prelease-preparation clean install`.
 
 ## Memory: no database
 ```sh
