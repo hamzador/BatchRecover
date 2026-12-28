@@ -6,8 +6,8 @@ test "$(uname -m)" = x86_64
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 curl --fail --silent --show-error --location --retry 3 --max-time 120 \
-  https://go.dev/dl/go1.27.4.linux-amd64.tar.gz -o "$work/go.tar.gz"
-echo "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840  $work/go.tar.gz" | sha256sum --check --status
+  https://go.dev/dl/go1.27.5.linux-amd64.tar.gz -o "$work/go.tar.gz"
+echo "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91  $work/go.tar.gz" | sha256sum --check --status
 tar -xzf "$work/go.tar.gz" -C "$work"
 git init --quiet "$work/gosu"
 git -C "$work/gosu" fetch --depth=1 https://github.com/tianon/gosu.git 29b939aa5bd4dc588af765b8248f6e39150d2565
