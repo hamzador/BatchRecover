@@ -1,5 +1,7 @@
 # Pre-release review
 
+> **Historical prepublication record.** BatchRecover 0.1.0 is now available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). The preparation instructions, decisions, open gates and evidence below are retained as recorded before publication; they do not describe the current publication status or establish which final commit or bundle was published. Do not treat this record as authorization for a new release.
+
 Scope: targeted maintainer review of domain validation, capture and state transitions, optimistic versions, handler dispatch, fencing, transaction boundaries, starter configuration, SQL dialects, and release scripts/build settings. Not an independent security audit or exhaustive review of third-party code.
 
 | Area | Review result / residual requirement |

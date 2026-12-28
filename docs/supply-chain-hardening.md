@@ -1,5 +1,7 @@
 # Prepublication supply-chain hardening
 
+> **Historical prepublication record.** BatchRecover 0.1.0 is now available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). The preparation instructions, decisions, open gates and evidence below are retained as recorded before publication; they do not describe the current publication status or establish which final commit or bundle was published. Do not treat this record as authorization for a new release.
+
 2026-11-15. Previous verified baseline: a9f4402479aa027c21730a79df8b44702061d863, run [43709908332](https://github.com/hamzador/BatchRecover/actions/runs/43709908332). The owner-signed ZIP hash ea3026136138f7ae18acb1336155d358f5dd546170070165d69d9ced3f45a408 and 21 signatures were independently rechecked with the supplied public key. That evidence is for the previous commit only.
 
 ## Changes and evidence required

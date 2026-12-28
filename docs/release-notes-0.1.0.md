@@ -1,8 +1,8 @@
-# BatchRecover 0.1.0 — release notes (not yet published)
+# BatchRecover 0.1.0 — release notes
 
 Capture. Correct. Replay.
 
-First version prepared for item-level recovery of sequential Spring Batch processor skips. Explicitly enroll a step, capture rejected input, review and correct a selected payload, then replay only eligible rejected records. Successful original rows are not rerun.
+First published version for item-level recovery of sequential Spring Batch processor skips. Explicitly enroll a step, capture rejected input, review and correct a selected payload, then replay only eligible rejected records. Successful original rows are not rerun.
 
 ## Highlights
 - Licensed under Apache License 2.0; full text in the repository and binary JARs.
@@ -14,10 +14,10 @@ First version prepared for item-level recovery of sequential Spring Batch proces
 - Opt-in starter and Micrometer outcomes; no web server, ORM, bundled database drivers or scheduler.
 - Independent CSV applications for both memory and PostgreSQL; [quick start](quickstart.md), [API guide](api.md), [SQL dialects](sql-dialects.md) and verified quality reports.
 
-## Artifacts planned for publication
-The parent POM plus core, storage-memory, storage-jdbc, spring-batch and spring-boot-starter, each library with binary, sources and Javadoc. No examples, coverage, benchmark or contract-test JAR published in this first release. Coordinates are io.github.hamzador at version 0.1.0 in the release checkout. Until publication, install locally; do not assume Maven Central resolves these coordinates.
+## Published library modules
+The five library modules (core, storage-memory, storage-jdbc, spring-batch and spring-boot-starter) are available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0) under `io.github.hamzador` at version `0.1.0`. The release uses a parent POM and library binary, source and Javadoc archives; examples, coverage, benchmarks and contract-test JARs are outside the public library modules. No local installation is required.
 
 ## Limits and operational requirements
 Memory is bounded and volatile; it does not join chunk transactions or roll back handler effects. JDBC guarantees require the same physical transaction for the host chunk and local replay writes. No guarantee for remote effects, read/write skips, remote/partitioned steps, cross-database atomicity, older Spring Batch versions, or SQL engines outside the tested matrix. Host owns authorization, data retention, scheduling, safe business validation and compatible migrations.
 
-The owner signed and verified an earlier rehearsal. Rebuild and sign the final commit; v0.1.0 is the planned SCM tag only and has not been created. No upload or release date has been approved. See [release checklist](release-checklist.md) and [review](release-review.md).
+See the [historical release checklist](release-checklist.md) and [pre-release review](release-review.md) for validation scope and earlier rehearsal evidence. Maven Central availability does not establish a Git tag, GitHub Release, exact signed commit or completion of every historical checklist item.

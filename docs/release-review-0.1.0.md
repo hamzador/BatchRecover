@@ -1,5 +1,7 @@
 # BatchRecover 0.1.0 — final prepublication review
 
+> **Historical prepublication record.** BatchRecover 0.1.0 is now available on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). The preparation instructions, decisions, open gates and evidence below are retained as recorded before publication; they do not describe the current publication status or establish which final commit or bundle was published. Do not treat this record as authorization for a new release.
+
 Review date: 2026-11-15. Reviewed baseline: [`a9f4402479aa027c21730a79df8b44702061d863`](https://github.com/hamzador/BatchRecover/commit/a9f4402479aa027c21730a79df8b44702061d863). Evidence: [successful main CI run 43709908332](https://github.com/hamzador/BatchRecover/actions/runs/43709908332), its archived SBOM, quality reports, test-key rehearsal, and the owner-signed corrected bundle `batchrecover-0.1.0-release-signed.zip`.
 
 ## Artifact identity

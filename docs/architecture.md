@@ -1,6 +1,6 @@
 # Architecture and technical specification
 
-Status: Sprints 0–10 merged through PR #14; final 0.1.0 metadata under validation, not published.
+Status: Version 0.1.0 is published on [Maven Central](https://central.sonatype.com/artifact/io.github.hamzador/batchrecover-spring-boot-starter/0.1.0). This specification describes the first release.
 
 ## 1. Goals and non-goals
 
@@ -46,7 +46,7 @@ Read callbacks provide a Throwable, not necessarily the source payload. Write ca
 
 ## 4. Java interfaces
 
-Current core interfaces; public API remains pre-release.
+Core interfaces in the 0.1.0 pre-1.0 release; backwards compatibility is not yet guaranteed.
 
 ```java
 public interface RecordIdentity<T> {
